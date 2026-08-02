@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="theme-color" content="#f5f0e7" /><title>Beaumont Classics — Maison Beaumont</title><meta name="description" content="Beaumont<br><em>Classics</em> von Maison Beaumont — Designed in Switzerland." /><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css" /></head>
+<body class="collection-page"><header class="site-header scrolled" id="siteHeader">
+    <nav class="nav container" aria-label="Hauptnavigation">
+      <div class="nav__side nav__side--left"><a href="index.html">Home</a><a href="index.html#collections">Collections</a></div>
+      <a class="nav__brand" href="index.html" aria-label="Maison Beaumont Startseite"><img src="assets/logo-transparent.png" alt="Maison Beaumont" /></a>
+      <div class="nav__side nav__side--right"><a href="index.html#journal">Journal</a><a href="index.html#contact">Contact</a></div>
+      <button class="menu-button" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span></button>
+    </nav>
+    <div class="mobile-menu" aria-hidden="true"><a href="index.html">Home</a><a href="index.html#collections">Collections</a><a href="index.html#journal">Journal</a><a href="index.html#contact">Contact</a><p>Designed in Switzerland</p></div>
+  </header>
+<main>
+<section class="collection-hero collection-hero--classic collection-hero--photo"><div class="collection-hero__art" aria-hidden="true" style="background-image:url('assets/classic-hero.jpeg')"></div><div class="collection-hero__shade"></div><div class="container collection-hero__content"><p class="eyebrow">Maison Beaumont · Switzerland</p><h1>Beaumont<br><em>Classics</em></h1><p>Permanent Collection · One essential</p></div></section>
+<section class="collection-intro section container reveal"><div><p class="eyebrow eyebrow--dark">The Collection</p><h2>Beaumont Classics</h2></div><p>Die permanente Kollektion beginnt mit einem einzigen, bewusst ausgewählten Essential: dem Beaumont Polo. Klar, vielseitig und unabhängig von der Saison.</p></section>
+<section class="private-order reveal"><div class="container private-order__inner"><p class="eyebrow">Private ordering</p><h2>Available by personal request.</h2><p>Die Produkte können von allen angesehen werden, sind jedoch nicht direkt online bestellbar. Eine Bestellung beginnt mit einer unverbindlichen Anfrage. Maison Beaumont bestätigt danach persönlich Verfügbarkeit, Grösse und weitere Details.</p></div></section><section class="collection-products container"><div class="collection-toolbar reveal"><span>01 Pieces</span><a href="index.html#collections">All collections ↗</a></div><div class="product-grid product-grid--collection"><article class="product-card reveal"><button type="button" class="product-card__image product-card__image--camel request-trigger" data-product="The Beaumont Polo"><span class="product-silhouette polo"></span><span class="product-card__action">Produkt anfragen ↗</span></button><div class="product-card__info"><div><p>The Beaumont Polo</p><span>Beaumont Classics</span></div><strong>By request</strong></div><button type="button" class="product-request-link request-trigger" data-product="The Beaumont Polo">Produkt anfragen <span>↗</span></button></article></div></section>
+<section class="collection-next"><p class="eyebrow">Continue exploring</p><a href="chamonix.html">Chamonix Collection <span>↗</span></a></section>
+</main><footer class="footer"><div class="container footer__top"><img src="assets/logo-transparent.png" alt="Maison Beaumont" /><div><p>Explore</p><a href="index.html#collections">Collections</a><a href="index.html#journal">Journal</a></div><div><p>Maison</p><a href="index.html#story">Our Story</a><a href="index.html#contact">Contact</a><a href="#">Instagram</a></div><div><p>Legal</p><a href="#">Shipping</a><a href="#">Privacy</a><a href="#">Terms</a></div></div><div class="container footer__bottom"><span>© 2026 Maison Beaumont</span><span>Designed in Switzerland</span><span>CHF · DE</span></div></footer><script src="script.js"></script>
+  <div class="request-modal" id="requestModal" aria-hidden="true">
+    <button class="request-modal__backdrop" type="button" data-close-request aria-label="Anfrage schliessen"></button>
+    <section class="request-modal__panel" role="dialog" aria-modal="true" aria-labelledby="requestTitle">
+      <button class="request-modal__close" type="button" data-close-request aria-label="Schliessen">×</button>
+      <p class="eyebrow eyebrow--dark">Private order request</p>
+      <h2 id="requestTitle">Produkt anfragen</h2>
+      <p class="request-modal__intro">Maison Beaumont nimmt Bestellungen persönlich entgegen. Sende eine unverbindliche Anfrage; Verfügbarkeit, Grösse und weitere Angaben werden anschliessend individuell bestätigt.</p>
+      <form class="request-form mail-form" action="https://formsubmit.co/the-maison-beaumont@proton.me" method="POST">
+        <input type="hidden" name="_subject" value="Neue Produktanfrage bei Maison Beaumont" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="https://maison-beaumont-zeta.vercel.app/danke.html" />
+        <input type="hidden" name="_url" value="https://maison-beaumont-zeta.vercel.app/" />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+        <label>Produkt<input name="product" type="text" readonly required></label>
+        <div class="request-form__row"><label>Name<input name="name" type="text" autocomplete="name" required></label><label>E-Mail<input name="email" type="email" autocomplete="email" required></label></div>
+        <div class="request-form__row"><label>Gewünschte Grösse<select name="size" required><option value="">Bitte wählen</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>Noch unsicher</option></select></label><label>Land<input name="country" type="text" autocomplete="country-name" value="Schweiz"></label></div>
+        <label>Nachricht <span>(optional)</span><textarea name="message" rows="3" placeholder="Fragen, gewünschte Farbe oder weitere Angaben"></textarea></label>
+        <button class="button button--dark" type="submit">Anfrage senden</button>
+        <p class="request-form__note">Dies ist eine unverbindliche Anfrage und noch keine Bestellung.</p>
+        <div class="request-form__success"><strong>Vielen Dank.</strong><span>Deine Anfrage wurde erfolgreich übermittelt.</span></div>
+      </form>
+    </section>
+  </div>
+</body></html>
